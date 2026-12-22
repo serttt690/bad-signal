@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101815">
+  <meta name="description" content="An interactive typography exhibition and editor for print textures, halftones, distortion and animated lettering.">
+  <title>BAD SIGNAL — Experimental Typography Laboratory</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <script type="module" crossorigin src="./assets/index-BzUbmC1G.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dad53OpI.css">
+</head>
+<body id="top">
+  <a class="skip" href="#lab">Skip to the playground</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#top" aria-label="Bad Signal home">BAD<span>↯</span>SIGNAL</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#plates">Plates</a><a href="#lab">Playground</a>
+      </nav>
+      <a class="top-link" href="#about">About</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="main-title">
+      <h1 class="sr-only" id="main-title">Bad Signal</h1>
+      <div class="hero-visual" id="hero-visual" aria-hidden="true">
+        <div class="hero-fallback"><span>BAD</span><span>SIGNAL</span></div>
+        <canvas id="hero-type"></canvas>
+      </div>
+      <div class="hero-bottom">
+        <a class="hero-enter" href="#plates">View the plates <span class="arrow-ne" aria-hidden="true"></span></a>
+      </div>
+    </section>
+
+    <div id="plates"></div>
+
+    <section id="lab" class="lab">
+      <div class="section-heading">
+        <h2>Playground</h2>
+      </div>
+      <div class="stage">
+        <div class="stage-toolbar">
+          <label class="preset-label">Material <select id="preset" aria-label="Material preset"></select></label>
+          <label class="preset-label format-label">Frame <select id="format" aria-label="Canvas frame"><option value="landscape">4:3</option><option value="square">1:1</option><option value="portrait">3:4</option></select></label>
+        </div>
+        <div class="stage-ground">
+          <div id="canvas-frame" class="canvas-frame">
+            <canvas id="editor-canvas" role="img" aria-label="Type composition"></canvas>
+          </div>
+        </div>
+        <div class="stage-foot">
+          <span class="resolution" id="resolution">1600 × 1200 PX</span>
+          <button type="button" class="text-button motion-button" id="motion-toggle" aria-pressed="false"><span id="motion-symbol" aria-hidden="true"></span><span id="motion-label">Pause motion</span></button>
+        </div>
+      </div>
+      <aside class="control-panel" aria-label="Editor controls">
+        <div class="tablist" role="tablist" aria-label="Setting groups">
+          <button type="button" role="tab" id="tab-type" aria-controls="panel-type" aria-selected="true">Type</button>
+          <button type="button" role="tab" id="tab-geometry" aria-controls="panel-geometry" aria-selected="false" tabindex="-1">Form</button>
+          <button type="button" role="tab" id="tab-material" aria-controls="panel-material" aria-selected="false" tabindex="-1">Material</button>
+          <button type="button" role="tab" id="tab-motion" aria-controls="panel-motion" aria-selected="false" tabindex="-1">Motion</button>
+        </div>
+        <div class="control-body" id="panel-type" role="tabpanel" aria-labelledby="tab-type"></div>
+        <div class="control-body" id="panel-geometry" role="tabpanel" aria-labelledby="tab-geometry" hidden></div>
+        <div class="control-body" id="panel-material" role="tabpanel" aria-labelledby="tab-material" hidden></div>
+        <div class="control-body" id="panel-motion" role="tabpanel" aria-labelledby="tab-motion" hidden></div>
+        <div class="control-actions">
+          <div class="split-actions"><button type="button" id="randomize">Randomize <span aria-hidden="true">⤨</span></button><button type="button" id="reset">Reset <span aria-hidden="true">↺</span></button></div>
+          <div class="export-actions" aria-label="Export">
+            <button type="button" id="export" class="export-button">Export PNG</button>
+            <button type="button" id="export-motion" class="export-button" aria-label="Export video">Export video</button>
+          </div>
+          <p id="status" aria-live="polite"></p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>Letters under<br>pressure</h2>
+        <div>
+          <p>An interactive exhibition and type editor. Set your own text, experiment with print and distortion, and export the result as an image or animation.</p>
+          <a class="source-link" href="./source/bad-signal.zip" download>Source code (ZIP)</a>
+        </div>
+      </div>
+      <footer class="footer"><a href="#top">Back to top ↑</a></footer>
+    </section>
+  </main>
+
+</body>
+</html>
